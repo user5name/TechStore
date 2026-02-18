@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>TechStore - Home</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+</head>
+<body class="bg-dark text-white">
+<div class="container text-center vh-100 d-flex flex-column justify-content-center align-items-center">
+    <img th:src="@{/images/TechStore.jpg}" alt="TechStore Logo"
+         style="width: 300px; height: auto; margin-bottom: 30px; border-radius: 15px; shadow: 0 4px 8px rgba(0,0,0,0.5);">
+
+    <h1 class="display-3 fw-bold">Welcome to <span class="text-primary">TechStore</span></h1>
+    <p class="lead">The best place for high-end gaming hardware.</p>
+
+    <div class="mt-4">
+        <a th:href="@{/products}" class="btn btn-primary btn-lg px-5 shadow">Enter the Shop</a>
+    </div>
+</div>
+</body>
+</html>
